@@ -11,7 +11,7 @@ module.exports = {
       // args: "mcp/ghrsst_mcp_server.py",
 
       // MCP server args
-      args: "--transport http --host 0.0.0.0 --port 8765 --path /mcp/metocean",
+      args: "--transport http --host 127.0.0.1 --port 8765 --path /mcp/metocean",
 
       // Process behavior
       instances: 1,

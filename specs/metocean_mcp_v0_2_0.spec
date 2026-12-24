@@ -4,6 +4,7 @@
 
 * **Server name/version:** `metocean-mcp` `0.2.0`
 * **HTTP base path (default):** `/mcp/metocean`
+* **HTTP bind (default):** `127.0.0.1:8765` (loopback only). The `--host` default and every launcher (`mcp/ecosystem.config.js`, `conf/simu.sh`) pass `127.0.0.1`; this replaces the `0.0.0.0:8765` bind in `ghrsst_mcp_v0_1_0.spec` § Transport. TLS terminates at NGINX, which proxies the public path to `http://127.0.0.1:8765` on the same host. Do not bind a non-loopback address unless a reviewed change adds a non-local consumer.
 * **User-Agent:** `metocean-mcp/0.2.0`
 * **ENV (additions):**
 
